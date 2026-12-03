@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-03T15:30:50.100612Z",
-  "source_file": "https://datalsasaf.lsasvcs.ipma.pt/PRODUCTS/MTG/MTFRPPixel/NATIVE/2026/12/03/LSA-509_MTG_MTFRPPIXEL-ListProduct_MTG-FD_202612031510.csv.gz",
-  "source_timestamp_utc": "2026-12-03T15:10:00Z",
+  "generated_at": "2026-12-03T15:40:33.740111Z",
+  "source_file": "https://datalsasaf.lsasvcs.ipma.pt/PRODUCTS/MTG/MTFRPPixel/NATIVE/2026/12/03/LSA-509_MTG_MTFRPPIXEL-ListProduct_MTG-FD_202612031520.csv.gz",
+  "source_timestamp_utc": "2026-12-03T15:20:00Z",
   "detections": [
     {
       "lat": 38.534339904785156,
       "lon": -8.496301651000977,
-      "frp": 5.809099428746068,
-      "confidence": "0.7282242178916931",
+      "frp": 5.189220226360384,
+      "confidence": "0.7052644491195679",
       "satellite": "MTG-FCI",
-      "acq_time_utc": "2026-12-03T15:10:00Z"
+      "acq_time_utc": "2026-12-03T15:20:00Z"
+    },
+    {
+      "lat": 37.818058013916016,
+      "lon": -8.078721046447754,
+      "frp": 7.880795855601356,
+      "confidence": "0.673592209815979",
+      "satellite": "MTG-FCI",
+      "acq_time_utc": "2026-12-03T15:20:00Z"
     },
     {
       "lat": 37.81783676147461,
       "lon": -8.066742897033691,
-      "frp": 19.379172308844044,
-      "confidence": "0.8831382989883423",
+      "frp": 44.48498765408273,
+      "confidence": "0.9731802940368652",
       "satellite": "MTG-FCI",
-      "acq_time_utc": "2026-12-03T15:10:00Z"
-    },
-    {
-      "lat": 37.81761932373047,
-      "lon": -8.054764747619629,
-      "frp": 7.1140183448528775,
-      "confidence": "0.5921518206596375",
-      "satellite": "MTG-FCI",
-      "acq_time_utc": "2026-12-03T15:10:00Z"
+      "acq_time_utc": "2026-12-03T15:20:00Z"
     },
     {
       "lat": 37.80479049682617,
       "lon": -8.065116882324219,
-      "frp": 4.873330071457835,
-      "confidence": "0.630448043346405",
+      "frp": 10.871013611020578,
+      "confidence": "0.6640903949737549",
       "satellite": "MTG-FCI",
-      "acq_time_utc": "2026-12-03T15:10:00Z"
+      "acq_time_utc": "2026-12-03T15:20:00Z"
     }
   ]
 }
