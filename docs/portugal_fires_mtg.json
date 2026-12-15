@@ -1,55 +1,71 @@
 {
-  "generated_at": "2026-12-15T11:20:23.796824Z",
-  "source_file": "https://datalsasaf.lsasvcs.ipma.pt/PRODUCTS/MTG/MTFRPPixel/NATIVE/2026/12/15/LSA-509_MTG_MTFRPPIXEL-ListProduct_MTG-FD_202612151100.csv.gz",
-  "source_timestamp_utc": "2026-12-15T11:00:00Z",
+  "generated_at": "2026-12-15T11:30:30.720688Z",
+  "source_file": "https://datalsasaf.lsasvcs.ipma.pt/PRODUCTS/MTG/MTFRPPixel/NATIVE/2026/12/15/LSA-509_MTG_MTFRPPIXEL-ListProduct_MTG-FD_202612151110.csv.gz",
+  "source_timestamp_utc": "2026-12-15T11:10:00Z",
   "detections": [
     {
       "lat": 42.003684997558594,
       "lon": -8.30126667022705,
-      "frp": 14.209720882769897,
-      "confidence": "0.5896002650260925",
+      "frp": 29.321492207885534,
+      "confidence": "0.9052415490150452",
       "satellite": "MTG-FCI",
-      "acq_time_utc": "2026-12-15T11:00:00Z"
+      "acq_time_utc": "2026-12-15T11:10:00Z"
+    },
+    {
+      "lat": 42.003421783447266,
+      "lon": -8.28841781616211,
+      "frp": 10.623197078968905,
+      "confidence": "0.6925210952758789",
+      "satellite": "MTG-FCI",
+      "acq_time_utc": "2026-12-15T11:10:00Z"
     },
     {
       "lat": 41.989620208740234,
       "lon": -8.311996459960938,
-      "frp": 11.128444794221616,
-      "confidence": "0.5716192126274109",
+      "frp": 32.432734507360514,
+      "confidence": "0.8349760174751282",
       "satellite": "MTG-FCI",
-      "acq_time_utc": "2026-12-15T11:00:00Z"
+      "acq_time_utc": "2026-12-15T11:10:00Z"
     },
     {
       "lat": 41.989356994628906,
       "lon": -8.299150466918945,
-      "frp": 43.12349095768498,
-      "confidence": "0.9579626321792603",
+      "frp": 76.3054528794162,
+      "confidence": "1.0",
       "satellite": "MTG-FCI",
-      "acq_time_utc": "2026-12-15T11:00:00Z"
+      "acq_time_utc": "2026-12-15T11:10:00Z"
     },
     {
       "lat": 41.98909378051758,
       "lon": -8.28630542755127,
-      "frp": 18.409616020923576,
-      "confidence": "0.26530882716178894",
+      "frp": 27.863123095331858,
+      "confidence": "0.8153895139694214",
       "satellite": "MTG-FCI",
-      "acq_time_utc": "2026-12-15T11:00:00Z"
+      "acq_time_utc": "2026-12-15T11:10:00Z"
     },
     {
       "lat": 41.975032806396484,
       "lon": -8.297037124633789,
-      "frp": 24.10961512767186,
-      "confidence": "0.6234760880470276",
+      "frp": 37.699691890595524,
+      "confidence": "0.7228609323501587",
       "satellite": "MTG-FCI",
-      "acq_time_utc": "2026-12-15T11:00:00Z"
+      "acq_time_utc": "2026-12-15T11:10:00Z"
     },
     {
-      "lat": 38.0284423828125,
-      "lon": -8.165075302124023,
-      "frp": 3.832709185871127,
-      "confidence": "0.4764920771121979",
+      "lat": 41.92230987548828,
+      "lon": -8.506805419921875,
+      "frp": 9.097503956057174,
+      "confidence": "0.6976557374000549",
       "satellite": "MTG-FCI",
-      "acq_time_utc": "2026-12-15T11:00:00Z"
+      "acq_time_utc": "2026-12-15T11:10:00Z"
+    },
+    {
+      "lat": 38.508419036865234,
+      "lon": -7.816186428070068,
+      "frp": 10.80585376371828,
+      "confidence": "0.8144046068191528",
+      "satellite": "MTG-FCI",
+      "acq_time_utc": "2026-12-15T11:10:00Z"
     }
   ]
 }
