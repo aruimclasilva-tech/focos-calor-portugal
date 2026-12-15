@@ -1,23 +1,55 @@
 {
-  "generated_at": "2026-12-15T12:50:33.325622Z",
-  "source_file": "https://datalsasaf.lsasvcs.ipma.pt/PRODUCTS/MTG/MTFRPPixel/NATIVE/2026/12/15/LSA-509_MTG_MTFRPPIXEL-ListProduct_MTG-FD_202612151230.csv.gz",
-  "source_timestamp_utc": "2026-12-15T12:30:00Z",
+  "generated_at": "2026-12-15T13:00:41.336155Z",
+  "source_file": "https://datalsasaf.lsasvcs.ipma.pt/PRODUCTS/MTG/MTFRPPixel/NATIVE/2026/12/15/LSA-509_MTG_MTFRPPIXEL-ListProduct_MTG-FD_202612151240.csv.gz",
+  "source_timestamp_utc": "2026-12-15T12:40:00Z",
   "detections": [
+    {
+      "lat": 42.023658752441406,
+      "lon": -8.573454856872559,
+      "frp": 6.323671803217412,
+      "confidence": "0.6928749084472656",
+      "satellite": "MTG-FCI",
+      "acq_time_utc": "2026-12-15T12:40:00Z"
+    },
+    {
+      "lat": 41.989356994628906,
+      "lon": -8.299150466918945,
+      "frp": 14.087270155824603,
+      "confidence": "0.6576166749000549",
+      "satellite": "MTG-FCI",
+      "acq_time_utc": "2026-12-15T12:40:00Z"
+    },
+    {
+      "lat": 41.98909378051758,
+      "lon": -8.28630542755127,
+      "frp": 8.951584250219694,
+      "confidence": "0.01",
+      "satellite": "MTG-FCI",
+      "acq_time_utc": "2026-12-15T12:40:00Z"
+    },
+    {
+      "lat": 41.975032806396484,
+      "lon": -8.297037124633789,
+      "frp": 9.283939408721265,
+      "confidence": "0.2662149965763092",
+      "satellite": "MTG-FCI",
+      "acq_time_utc": "2026-12-15T12:40:00Z"
+    },
     {
       "lat": 38.508419036865234,
       "lon": -7.816186428070068,
-      "frp": 9.263852799892298,
-      "confidence": "0.7639930844306946",
+      "frp": 13.472590983942464,
+      "confidence": "0.8524599075317383",
       "satellite": "MTG-FCI",
-      "acq_time_utc": "2026-12-15T12:30:00Z"
+      "acq_time_utc": "2026-12-15T12:40:00Z"
     },
     {
-      "lat": 38.495182037353516,
-      "lon": -7.81455135345459,
-      "frp": 13.747766739027703,
-      "confidence": "0.8518522381782532",
+      "lat": 38.508201599121094,
+      "lon": -7.804091930389404,
+      "frp": 9.235339237321735,
+      "confidence": "0.8089141249656677",
       "satellite": "MTG-FCI",
-      "acq_time_utc": "2026-12-15T12:30:00Z"
+      "acq_time_utc": "2026-12-15T12:40:00Z"
     }
   ]
 }
