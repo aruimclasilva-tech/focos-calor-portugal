@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-28T23:30:34.705008Z",
-  "source_file": "https://datalsasaf.lsasvcs.ipma.pt/PRODUCTS/MTG/MTFRPPixel/NATIVE/2026/12/28/LSA-509_MTG_MTFRPPIXEL-ListProduct_MTG-FD_202612282310.csv.gz",
-  "source_timestamp_utc": "2026-12-28T23:10:00Z",
+  "generated_at": "2026-12-28T23:40:25.103137Z",
+  "source_file": "https://datalsasaf.lsasvcs.ipma.pt/PRODUCTS/MTG/MTFRPPixel/NATIVE/2026/12/28/LSA-509_MTG_MTFRPPIXEL-ListProduct_MTG-FD_202612282320.csv.gz",
+  "source_timestamp_utc": "2026-12-28T23:20:00Z",
   "detections": [
     {
       "lat": 41.70354461669922,
       "lon": -8.244531631469727,
-      "frp": 10.53806377094211,
-      "confidence": "0.8760519623756409",
+      "frp": 4.0850851716665515,
+      "confidence": "0.7652772068977356",
       "satellite": "MTG-FCI",
-      "acq_time_utc": "2026-12-28T23:10:00Z"
+      "acq_time_utc": "2026-12-28T23:20:00Z"
     },
     {
       "lat": 41.703285217285156,
       "lon": -8.2317533493042,
-      "frp": 9.758709440058697,
-      "confidence": "0.8665671944618225",
+      "frp": 11.49268027150699,
+      "confidence": "0.8860570788383484",
       "satellite": "MTG-FCI",
-      "acq_time_utc": "2026-12-28T23:10:00Z"
+      "acq_time_utc": "2026-12-28T23:20:00Z"
     }
   ]
 }
