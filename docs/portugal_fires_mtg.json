@@ -1,15 +1,6 @@
 {
-  "generated_at": "2026-12-28T15:30:51.629945Z",
-  "source_file": "https://datalsasaf.lsasvcs.ipma.pt/PRODUCTS/MTG/MTFRPPixel/NATIVE/2026/12/28/LSA-509_MTG_MTFRPPIXEL-ListProduct_MTG-FD_202612281510.csv.gz",
-  "source_timestamp_utc": "2026-12-28T15:10:00Z",
-  "detections": [
-    {
-      "lat": 38.508419036865234,
-      "lon": -7.816186428070068,
-      "frp": 3.40487210467618,
-      "confidence": "0.601140558719635",
-      "satellite": "MTG-FCI",
-      "acq_time_utc": "2026-12-28T15:10:00Z"
-    }
-  ]
+  "generated_at": "2026-12-28T15:40:27.032474Z",
+  "source_file": "https://datalsasaf.lsasvcs.ipma.pt/PRODUCTS/MTG/MTFRPPixel/NATIVE/2026/12/28/LSA-509_MTG_MTFRPPIXEL-ListProduct_MTG-FD_202612281520.csv.gz",
+  "source_timestamp_utc": "2026-12-28T15:20:00Z",
+  "detections": []
 }
